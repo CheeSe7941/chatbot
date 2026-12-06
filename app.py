@@ -1,20 +1,21 @@
-from flask import Flask 
 
-app = Flask(__name__) 
+from flask import Flask
 
-@app.route("/") 
+app = Flask(__name__)
 
-def chat(): 
+@app.route("/")
 
-    total = 0 
+def chat():
 
-    for i in range(2_000_000): 
+    total = 0
 
-        total += i % 7 
+    for i in range(2_000_000):
 
-        return "(auto deployed) Hello! I'm the mini chatbot for the Cloud 
-Infrastructure Management class. How can I help you?" 
+        total += i % 7
 
-        if __name__ == "__main__": 
+    return "(auto deployed) Hello! I'm the mini chatbot for the Cloud Infrastructure Management class. How can I help you?"
 
-            app.run(host="0.0.0.0", port=5000) 
+if __name__ == "__main__":
+
+    app.run(host="0.0.0.0", port=5000)
+
