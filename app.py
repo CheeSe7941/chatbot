@@ -13,8 +13,7 @@ def chat():
         total += i % 7 
 
         return "(auto deployed) Hello! I'm the mini chatbot for the Cloud 
-
-        Infrastructure Management class. How can I help you?" 
+Infrastructure Management class. How can I help you?" 
 
         if __name__ == "__main__": 
 
